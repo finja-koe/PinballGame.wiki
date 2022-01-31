@@ -32,25 +32,47 @@ When there is no interaction with the game
 
 # Onboarding
 Little tutorial at the beginning of the game
-## Onboarding Check Win
-## Onboarding Learning
-## Onboarding Script
-## Skip Onboarding
-## Steuerung Onboarding
+
+### Onboarding Learning
+* Game control for the first part of the onboarding
+  * diffrent timing than default control
+* Serial communication
+* Trigger for Animation
+
+### Steuerung Onboarding
+* Game control in the second half of onboarding
+* handels input data from mat
+* Serial communication
+
+### Onboarding Check Win
+* As the name said: Checks if the ball is in the shell
+
+### Onboarding Leave Script
+* Check if player is gone, if there is no one on the mat for 10s it will reset the game
+* Serial Communication
+* Trigger for animation
+
+### Onboarding Script
+* Animator Script to call Functions of other Scripts via animator
+
+### Skip Onboarding
+* Checks at the beginning card of Onboarding if player jumped to skip Onboarding. If true it will load next scene
+
 
 ***
 # Level Main
 The main Scene of the game. 
-## Animator Canvas
+### Animator Canvas
 Script to call functions from other Scripts via Animator
-## Blinking Script
-## Countdown Script
-## Heart Script
-## Hint Script
-## Ignore Script
-## Leave Game
-## Rest Level Script
-## Teleport Script
-## Verlagerung Statisch
+### Blinking Script
+
+### Countdown Script
+### Heart Script
+### Hint Script
+### Ignore Script
+### Leave Game
+### Rest Level Script
+### Teleport Script
+### Verlagerung Statisch
 
 

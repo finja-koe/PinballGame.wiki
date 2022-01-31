@@ -14,14 +14,18 @@ Scripts that are used in all scenes of the game
 
 # Idle Screen
 When there is no interaction with the game
+
 ### Animator Idle Screen
 * Script to call functions via the Animator. -> Turn on lights, load next Scene
+
 ### Leave Idle
 * Script to check if the player is gone. If there is no one on the mat, it will reset the game
+
 ### Start Script Serial
 * Animates the spotlights if someone is standing in the mat
 * handle inputs from the mat
 * Send right states to the mat for the LEDs
+
 ### Start Script
 * The same like "Start Script Serial" but without serial communication
 
@@ -62,12 +66,20 @@ Little tutorial at the beginning of the game
 ***
 # Level Main
 The main Scene of the game. 
+
 ### Animator Canvas
-Script to call functions from other Scripts via Animator
+* Script to call functions from other Scripts via Animator
+
 ### Blinking Script
+* Let the ball und shell shine bright at the beginning of each level 
 
 ### Countdown Script
+* Does a countdown before entering the scene
+
 ### Heart Script
+* Responsible for all UI-Animation triggers 
+  * Level done/ time over/ all level done/ game over
+* UI Input like level-Timer, Heart bar, level Indicator
 ### Hint Script
 ### Ignore Script
 ### Leave Game

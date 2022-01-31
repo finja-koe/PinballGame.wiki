@@ -52,7 +52,7 @@ Little tutorial at the beginning of the game
 * As the name said: Checks if the ball is in the shell
 
 ### Onboarding Leave Script
-* Check if player is gone, if there is no one on the mat for 10s it will reset the game
+* Check if player is gone, if there is no one on the mat for like 10s it will reset the game
 * Serial Communication
 * Trigger for animation
 
@@ -80,6 +80,8 @@ The main Scene of the game.
 * Responsible for all UI-Animation triggers 
   * Level done/ time over/ all level done/ game over
 * UI Input like level-Timer, Heart bar, level Indicator
+* Main Functions:
+`void timeFunction()` ` void checkTimeOver()` `void gameOverFunc()` `void tryAgainFunc()` `void youWinFunc()` `void wellDoneFunc()` `int calculateStars()`
 ### Hint Script
 ### Ignore Script
 ### Leave Game

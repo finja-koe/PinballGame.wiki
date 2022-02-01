@@ -9,7 +9,6 @@ Scripts that are used in all scenes of the game
 
 
 
-
 ***
 
 # Idle Screen

@@ -66,38 +66,6 @@ Little tutorial at the beginning of the game
 # Level Main
 The main Scene of the game. 
 
-### Animator Canvas
-* Script to call functions from other Scripts via Animator
-
-### Blinking Script
-* Let the ball und shell shine bright at the beginning of each level 
-
-### Countdown Script
-* Does a countdown before entering the scene
-
-### Heart Script
-* UI Animation
-* Responsible for all UI-Animation triggers 
-  * Level done/ time over/ all level done/ game over
-* UI Input like level-Timer, Heart bar, level Indicator
-* Serial communication
-* Main Functions:
-`void timeFunction()` ` void checkTimeOver()` `void gameOverFunc()` `void tryAgainFunc()` `void youWinFunc()` `void wellDoneFunc()` `int calculateStars()`
-
-### Hint Script
-* Gives a hint if the player should jump, but isn't doing anything
-* Starts corresponding UI Animation
-### Ignore Script
-* Ignores colliders of given GameObjects (for moving obstacles)
-
-### Leave Game
-** Check if player is gone, if there is no one on the mat for like 10s it will reset the game
-* Serial Communication
-* Trigger for animation
-
-### Rest Level Script
-* Resets all level after "no time left"
-
 ### Teleport Script
 * Checks  if level is done (if ball is in shell)
 * Teleports ball to the next level
@@ -110,6 +78,39 @@ The main Scene of the game.
 * Handels input data from the mat 
 * displays the right indicators
 * serial communication
+
+### Heart Script
+* UI Animation
+* Responsible for all UI-Animation triggers 
+  * Level done/ time over/ all level done/ game over
+* UI Input like level-Timer, Heart bar, level Indicator
+* Serial communication
+* Main Functions:
+`void timeFunction()` ` void checkTimeOver()` `void gameOverFunc()` `void tryAgainFunc()` `void youWinFunc()` `void wellDoneFunc()` `int calculateStars()`
+
+### Animator Canvas
+* Script to call functions from other Scripts via Animator
+
+### Blinking Script
+* Let the ball und shell shine bright at the beginning of each level 
+
+### Countdown Script
+* Does a countdown before entering the scene
+
+### Hint Script
+* Gives a hint if the player should jump, but isn't doing anything
+* Starts corresponding UI Animation
+### Ignore Script
+* Ignores colliders of given GameObjects (for moving obstacles)
+
+### Leave Game
+* Check if player is gone, if there is no one on the mat for like 10s it will reset the game
+* Serial Communication
+* Trigger for animation
+
+### Rest Level Script
+* Resets all level after "no time left"
+
 
 
 
